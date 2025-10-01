@@ -1,7 +1,7 @@
 {
   "name": "simplifit-whatsapp-webhook",
   "version": "1.0.0",
-  "description": "Webhook do WhatsApp para o Simplifit",
+  "description": "Webhook do WhatsApp para Simplifit",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
